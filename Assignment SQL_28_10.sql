@@ -62,4 +62,4 @@ SELECT day, sum(tip) FROM tips_dataset group by day order by sum(tip) desc;
 SELECT day, AVG(tip/total_bill*100) FROM tips_dataset group by day;
 
 #### Calculate the average party size for each day and time combination.
-SELECT time, AVG(size) FROM tips_dataset group by time;
+SELECT day,time, AVG(size) FROM tips_dataset group by day,time;
